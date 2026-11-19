@@ -1,6 +1,6 @@
 # jmalloc
 
-Implementation of memory allocator
+A user-space memory allocator for Linux that implements `malloc`, `free`, `calloc` and `realloc` using [sbrk](https://manned.org/brk.2). It can run real programs via `LD_PRELOAD`
 
 ## Setup
 
@@ -24,6 +24,12 @@ make run
 
 ```bash
 make test
+```
+
+To run the tests with `UBSan`:
+
+```bash
+make UBSAN=1 test
 ```
 
 ## Run program with the allocator
